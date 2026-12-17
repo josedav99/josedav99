@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Jose David
 
-<!--
-**josedav99/josedav99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
+con formación en Derecho.
 
-Here are some ideas to get you started:
+Estoy aprendiendo:
+- Programación orientada a objetos
+- Diseño de bases de datos
+- HTML
+- Sistemas informáticos y entornos de desarrollo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa crear software para entornos donde la tecnología
+y la normativa se cruzan, como legaltech y administración digital.
